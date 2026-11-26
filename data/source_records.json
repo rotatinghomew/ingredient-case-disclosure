@@ -1,0 +1,166 @@
+{
+  "label_links": [
+    {
+      "label": "G17-43",
+      "store": "S1",
+      "lot": "R84",
+      "grade": "ambiguous"
+    },
+    {
+      "label": "G17-43",
+      "store": "S1",
+      "lot": "R85",
+      "grade": "ambiguous"
+    },
+    {
+      "label": "G17-43",
+      "store": "S1",
+      "lot": "R85",
+      "grade": "verified",
+      "issuer": "brand",
+      "at": "2026-11-26T09:20:00+08:00"
+    },
+    {
+      "label": "R001",
+      "store": "S1",
+      "lot": "R86",
+      "grade": "verified",
+      "issuer": "brand"
+    }
+  ],
+  "recipe_links": [
+    {
+      "lot": "R84",
+      "ingredient_lots": [
+        "I-771"
+      ],
+      "formula_fraction": "0.017"
+    },
+    {
+      "lot": "R85",
+      "ingredient_lots": [
+        "I-773",
+        "I-774"
+      ],
+      "formula_fraction": "0.024"
+    },
+    {
+      "lot": "R86",
+      "ingredient_lots": [
+        "I-775"
+      ],
+      "formula_fraction": "0.018"
+    }
+  ],
+  "declarations": [
+    {
+      "ref": "S-62",
+      "version": 1,
+      "ingredient_lots": [
+        "I-771",
+        "I-773"
+      ],
+      "subject": "milk",
+      "declared": "absent",
+      "disclose_to": [
+        "medical-coordinator"
+      ]
+    },
+    {
+      "ref": "S-62",
+      "version": 2,
+      "ingredient_lots": [
+        "I-773"
+      ],
+      "subject": "milk",
+      "declared": "unknown",
+      "disclose_to": [
+        "medical-coordinator"
+      ],
+      "at": "2026-11-26T09:25:00+08:00"
+    },
+    {
+      "ref": "S-94",
+      "version": 1,
+      "ingredient_lots": [
+        "I-774"
+      ],
+      "subject": "soy",
+      "declared": "present",
+      "disclose_to": [
+        "medical-coordinator"
+      ]
+    },
+    {
+      "ref": "S-95",
+      "version": 1,
+      "ingredient_lots": [
+        "I-775"
+      ],
+      "subject": "soy",
+      "declared": "absent",
+      "disclose_to": [
+        "medical-coordinator"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "C-37",
+      "label": "G17-43",
+      "store": "S1",
+      "contact": "case-contact-37"
+    },
+    {
+      "id": "C-39",
+      "label": "R001",
+      "store": "S1",
+      "contact": "case-contact-39"
+    }
+  ],
+  "case_scopes": [
+    {
+      "case": "C-37",
+      "recipient": "M1",
+      "category": "medical-coordinator",
+      "scopes": [
+        "subject",
+        "declared",
+        "ref",
+        "version"
+      ],
+      "from": "2026-11-26T08:50:00+08:00",
+      "to": "2026-11-26T09:26:00+08:00"
+    },
+    {
+      "case": "C-37",
+      "recipient": "M2",
+      "category": "medical-coordinator",
+      "scopes": [
+        "subject",
+        "declared"
+      ],
+      "from": "2026-11-26T09:05:00+08:00",
+      "to": "2026-11-26T12:00:00+08:00"
+    },
+    {
+      "case": "C-39",
+      "recipient": "M1",
+      "category": "medical-coordinator",
+      "scopes": [
+        "subject",
+        "declared"
+      ],
+      "from": "2026-11-26T08:40:00+08:00",
+      "to": "2026-11-26T14:00:00+08:00"
+    }
+  ],
+  "confirmations": [
+    {
+      "case": "C-37",
+      "recipient": "M2",
+      "delivery_ref": "D-8",
+      "at": "2026-11-26T09:12:00+08:00"
+    }
+  ]
+}
